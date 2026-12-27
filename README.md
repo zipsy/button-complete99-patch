@@ -84,3 +84,7 @@ and it never could.
 (older 0x200-aligned layout). The patcher keeps a full invariant checklist —
 any drift in one field without the matching drift in its dependents is caught
 before a file is ever written.*
+
+## License
+
+MIT — see [LICENSE](LICENSE). (The patcher is original code; the game binary is not part of this repo and remains the property of its publisher.)
